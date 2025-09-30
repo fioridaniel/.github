@@ -1,5 +1,4 @@
 <h1 align="center">Daniel Fiori</h1>
-<h3 align="center">Desenvolvedor Backend | Apaixonado por tecnologia</h3>
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=fioridaniel&show_icons=true&theme=radical" alt="GitHub Stats" height="165"/>
